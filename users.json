@@ -41,12 +41,13 @@
     "iter": 200000,
     "hwid": "PC-181240EB1299"
 },
-    "KyawMobile": {
+    "kyawmobile": {
     "active": true,
-    "salt": "fdb9b5605d57ab0fd3606753feb9e9a9",
-    "hash": "d548f563eaf685ca13cdeef9d2025b648cf9d3f8f0179cecebc3668523bf1abd",
+    "salt": "ec5a40d052f01ce5442ee863aac02dd5",
+    "hash": "8667fc226c4bf7a18667648b5279e75b3d1a9bc519ce7ad2486f37766c42668e",
     "iter": 200000,
     "hwid": "PC-9E1951D89E70"
+}
 }
     
   }
