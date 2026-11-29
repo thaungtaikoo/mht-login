@@ -54,8 +54,15 @@
       "hash": "b3ef486614eeec93e72733c49cb5ae30ee0161c50b9713de2ebf9fddb33dcf10",
       "iter": 200000,
       "hwid": "PC-181240EB1299"
-    }
+    },
+    "Winechit": {
+    "active": true,
+    "salt": "0ed1374dbed65e96b959bc3db1cc72bc",
+    "hash": "dd5349f811c5ea9fb9687058296b47e3ea6a70b7e3c9e7954927303b2a12010c",
+    "iter": 200000,
+    "hwid": "PC-D972B6F73651"
+
   }
 }
-
+}
   
