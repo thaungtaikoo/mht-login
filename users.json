@@ -61,6 +61,13 @@
     "hash": "97d236a6db8e2739740669503e088f997491a2c4af60343abe140bffb7913ebe",
     "iter": 200000,
     "hwid": "PC-D972B6F73651"
+},
+    "proaimobile": {
+    "active": true,
+    "salt": "6930797e3421dbda3f15d996ca66a05e",
+    "hash": "347ea6ac08241a590a47766eb561331f5f95b2e22f6410e611834f39ad8c3550",
+    "iter": 200000,
+    "hwid": "PC-25A3AD8389F8"
 }
 }
 }
