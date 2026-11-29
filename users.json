@@ -47,6 +47,13 @@
     "hash": "8667fc226c4bf7a18667648b5279e75b3d1a9bc519ce7ad2486f37766c42668e",
     "iter": 200000,
     "hwid": "PC-9E1951D89E70"
+},
+    "minhtetthar": {
+    "active": true,
+    "salt": "569fda548614f0731bf59c8847ac7e27",
+    "hash": "b3ef486614eeec93e72733c49cb5ae30ee0161c50b9713de2ebf9fddb33dcf10",
+    "iter": 200000,
+    "hwid": "PC-181240EB1299"
 }
 }
     
