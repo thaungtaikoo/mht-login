@@ -55,14 +55,13 @@
       "iter": 200000,
       "hwid": "PC-181240EB1299"
     },
-    "Winechit": {
+  "winechit": {
     "active": true,
-    "salt": "0ed1374dbed65e96b959bc3db1cc72bc",
-    "hash": "dd5349f811c5ea9fb9687058296b47e3ea6a70b7e3c9e7954927303b2a12010c",
+    "salt": "2b120c65ee624713834060119244e9c0",
+    "hash": "97d236a6db8e2739740669503e088f997491a2c4af60343abe140bffb7913ebe",
     "iter": 200000,
     "hwid": "PC-D972B6F73651"
-
-  }
+}
 }
 }
   
