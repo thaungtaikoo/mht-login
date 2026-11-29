@@ -40,6 +40,13 @@
     "hash": "13934af81430163cc3f91ebb2b11f30e76c204095c2aa433013827c2f235f7c4",
     "iter": 200000,
     "hwid": "PC-181240EB1299"
+},
+    "KyawMobile": {
+    "active": true,
+    "salt": "fdb9b5605d57ab0fd3606753feb9e9a9",
+    "hash": "d548f563eaf685ca13cdeef9d2025b648cf9d3f8f0179cecebc3668523bf1abd",
+    "iter": 200000,
+    "hwid": "PC-9E1951D89E70"
 }
     
   }
