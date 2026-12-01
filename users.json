@@ -75,6 +75,13 @@
     "hash": "64ac10c0e1be538dd1345efe17c512c762393557323893aa75481bbbb2ca7c58",
     "iter": 200000,
     "hwid": "PC-53CAF951E057"
+},
+    "mmobile": {
+    "active": true,
+    "salt": "071e789dc09e67d2dfd90ad164dc782a",
+    "hash": "e8927683d0553e92cbc8d563373142c557c2e08de5fca7c71fb4af882ce67720",
+    "iter": 200000,
+    "hwid": "PC-3A67E9F13FF3"
 }
 }
 }
