@@ -82,6 +82,13 @@
     "hash": "e8927683d0553e92cbc8d563373142c557c2e08de5fca7c71fb4af882ce67720",
     "iter": 200000,
     "hwid": "PC-FE7964C4F2FC"
+},
+    "winzawhtet74": {
+    "active": true,
+    "salt": "283f6f9167285f6f04d518ac69dcbcd1",
+    "hash": "f53a9b04e0a5f88eb4bf276c33441b04b41062dc34e360201d83c4ff4dda534e",
+    "iter": 200000,
+    "hwid": "PC-883D9F1BC34C"
 }
 }
 }
