@@ -89,6 +89,13 @@
     "hash": "f53a9b04e0a5f88eb4bf276c33441b04b41062dc34e360201d83c4ff4dda534e",
     "iter": 200000,
     "hwid": "PC-883D9F1BC34C"
+},
+    "winechit": {
+    "active": true,
+    "salt": "ec8d1fafad3ea24ab5da37a5ac9e4479",
+    "hash": "dafb42b06b32102d83f21393987f8d4206b1cb004b5305927a270e2aad6ad80f",
+    "iter": 200000,
+    "hwid": "PC 4661EF3DA28B"
 }
 }
 }
