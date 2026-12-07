@@ -90,12 +90,12 @@
     "iter": 200000,
     "hwid": "PC-883D9F1BC34C"
 },
-    "winechit": {
+   "winechit": {
     "active": true,
-    "salt": "ec8d1fafad3ea24ab5da37a5ac9e4479",
-    "hash": "dafb42b06b32102d83f21393987f8d4206b1cb004b5305927a270e2aad6ad80f",
+    "salt": "5fea4204ba16e0f55644524730847102",
+    "hash": "185e58f0e109327a35b4ba2ca6782c363598f87264aaaa3e4a2f385ac608ffef",
     "iter": 200000,
-    "hwid": "PC 4661EF3DA28B"
+    "hwid": "PC-4661EF3DA28B"
 }
 }
 }
