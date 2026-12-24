@@ -110,6 +110,13 @@
     "hash": "16ae153dff2ae5e85b3525457e6b50921b12832b7dcfa3265a27e515ade1d39c",
     "iter": 200000,
     "hwid": "PC-99BA020561D3"
+},
+    "brightstar": {
+    "active": true,
+    "salt": "d6aa547553b3d4eea1845f8366633e15",
+    "hash": "4e9c29ec8240ead7ead28d364d56a0530ff142bcd7856e1351f9f8aa092488c8",
+    "iter": 200000,
+    "hwid": "PC-B4FB580E9975"
 }
 }
 }
