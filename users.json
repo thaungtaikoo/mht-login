@@ -96,6 +96,13 @@
     "hash": "185e58f0e109327a35b4ba2ca6782c363598f87264aaaa3e4a2f385ac608ffef",
     "iter": 200000,
     "hwid": "PC-4661EF3DA28B"
+},
+    "wailinphyo": {
+    "active": true,
+    "salt": "504d4b1b8d529dc65538522563b2d682",
+    "hash": "b6d1dac4decb6a7d9e4959dce4c7489ff9d9f89e6cc0969e734650011da75ed6",
+    "iter": 200000,
+    "hwid": "PC-D942D79077F3"
 }
 }
 }
