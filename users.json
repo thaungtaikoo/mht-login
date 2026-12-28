@@ -117,6 +117,13 @@
     "hash": "4e9c29ec8240ead7ead28d364d56a0530ff142bcd7856e1351f9f8aa092488c8",
     "iter": 200000,
     "hwid": "PC-B4FB580E9975"
+},
+    "wailin9856": {
+    "active": true,
+    "salt": "e43d3adb5b20fdd5cfa74dbe5fbab6a6",
+    "hash": "c4b03d87cf97102571906cfb6fc2bf1884360b579713e9505897cb15468a4de4",
+    "iter": 200000,
+    "hwid": "PC- 31663DB8AC60"
 }
 }
 }
