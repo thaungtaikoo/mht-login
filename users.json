@@ -124,6 +124,13 @@
     "hash": "c4b03d87cf97102571906cfb6fc2bf1884360b579713e9505897cb15468a4de4",
     "iter": 200000,
     "hwid": "PC-31663DB8AC60"
+},
+    "ahmobile": {
+    "active": true,
+    "salt": "97166f8aa122943d1321b8fa6d4eb53d",
+    "hash": "59d2f169e31378953f352f424779eef4f94063f6cca48c222948775ed0304ddd",
+    "iter": 200000,
+    "hwid": "PC-18A83F5AAE4A"
 }
 }
 }
